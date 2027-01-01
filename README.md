@@ -1,88 +1,83 @@
 # Dubai Talent Intelligence — 3D Workforce Dashboard
 
-A portfolio project that presents an interactive concept dashboard about Dubai's workforce and job-market intelligence. The current version is a front-end prototype built with HTML, CSS, JavaScript and Three.js.
+An interactive portfolio prototype exploring Dubai workforce and job-market questions through a 3D industry skyline, dashboard indicators and Business Analysis deliverables.
+
+![Dubai Talent Intelligence dashboard concept preview](assets/dashboard-preview.svg)
 
 ## Live dashboard
 
-**[Open Dubai Talent Intelligence](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)**
+**[Open the interactive 3D dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)**
 
-> GitHub Pages must be enabled for the live link to work.
+The dashboard includes:
+- Interactive Three.js 3D industry skyline (drag to orbit, scroll to zoom, click towers).
+- Workforce KPI cards and industry filter.
+- Illustrative industry demand index.
+- Skills intelligence and seniority mix.
+- Illustrative hiring trend and salary-band views.
+- Business Analysis workbench with links to project artefacts.
 
-## Current dashboard visualisation
+## Business Analysis documentation
 
-The dashboard currently includes:
-
-- Four KPI cards showing illustrative sample counts.
-- An interactive 3D skyline made with Three.js. Drag to rotate the skyline and scroll to zoom.
-- An illustrative industry-demand bar display.
-- A skills section with example skill tags.
-- A Business Analysis workbench listing key BA activities.
-
-### Dashboard layout
-
-The current page is organised into these visible sections:
-
-| Dashboard section | What it shows |
+| Deliverable | File |
 |---|---|
-| **01 — Workforce KPIs** | Four illustrative sample KPI cards |
-| **02 — 3D hiring skyline** | Interactive industry towers; drag to rotate and scroll to zoom |
-| **03 — Industry mix** | Illustrative demand bars for selected industries |
-| **04 — Skills intelligence** | Example technical and Business Analyst skill tags |
-| **05 — BA workbench** | A summary of the Business Analysis activities represented |
+| Business Requirements Document | [docs/BRD.md](docs/BRD.md) |
+| Stakeholder analysis | [docs/stakeholder-analysis.md](docs/stakeholder-analysis.md) |
+| As-Is / To-Be and gap analysis | [docs/process-gap-analysis.md](docs/process-gap-analysis.md) |
+| User stories, acceptance criteria and UAT | [docs/user-stories-uat.md](docs/user-stories-uat.md) |
+| KPI dictionary | [docs/kpi-dictionary.md](docs/kpi-dictionary.md) |
+| RACI and MoSCoW prioritisation | [docs/raci-moscow.md](docs/raci-moscow.md) |
+| Analysis methodology and limitations | [analysis/analysis-notes.md](analysis/analysis-notes.md) |
 
-**Page flow:** Workforce KPIs → 3D hiring skyline + industry mix + skills intelligence → Business Analysis workbench.
+## Data and SQL
 
-## Business Analyst concepts represented
+- [Synthetic sample CSV](data/sample-jobs.csv)
+- [Example SQL queries](sql/queries.sql)
 
-The workbench introduces these Business Analysis concepts:
+All sample records and dashboard metrics are synthetic demonstration content. They are not verified Dubai labour-market statistics, live job advertisements or confirmed salary offers. The 3D skyline is conceptual and does not represent actual building locations or measured district demand.
 
-- Business Requirements Document (BRD)
-- Stakeholder analysis
-- As-Is / To-Be process thinking
-- Gap analysis
-- User stories and acceptance criteria
-- KPI dictionary
-- RACI
-- User Acceptance Testing (UAT)
-- MoSCoW prioritisation
+## Technology
 
-These are currently presented as topics in the dashboard workbench; separate BA document files and detailed deliverables have not yet been added.
-
-## Technology used
-
-- **HTML and CSS** — page structure and styling
-- **JavaScript** — dashboard behaviour and interactions
-- **Three.js** — interactive 3D skyline visualisation
-
-## Repository contents
-
-```text
-.
-├── README.md
-└── index.html
-```
+- HTML, CSS and JavaScript
+- Three.js for interactive 3D rendering
+- Canvas API for the trend chart
+- GitHub Pages for static hosting
 
 ## Run locally
 
-1. Clone or download this repository.
+1. Clone this repository.
 2. Open `index.html` in a modern browser.
-3. Keep an internet connection available so the Three.js library can load from its CDN.
+3. Keep an internet connection available for the Three.js and font CDN resources.
 
-## Publish with GitHub Pages
+## Deploy with GitHub Pages
 
-1. Open this repository on GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**.
-5. Click **Save** and wait for deployment to complete.
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Select **main** and **/(root)**, then save.
+4. Wait for the Pages deployment workflow to complete.
+5. Visit https://syedmohammedsaad.github.io/dubai-talent-intelligence-/
 
-The published site should be available at:
+## Repository structure
 
-https://syedmohammedsaad.github.io/dubai-talent-intelligence-/
-
-## Data note
-
-All displayed counts, industry values and skill examples are illustrative demo content. They are not verified Dubai job-market statistics, live job listings or confirmed salary data. The current prototype does not connect to a live job-market dataset.
+```text
+.
+├── index.html
+├── README.md
+├── assets/
+│   └── dashboard-preview.svg
+├── analysis/
+│   └── analysis-notes.md
+├── data/
+│   └── sample-jobs.csv
+├── docs/
+│   ├── BRD.md
+│   ├── stakeholder-analysis.md
+│   ├── process-gap-analysis.md
+│   ├── user-stories-uat.md
+│   ├── kpi-dictionary.md
+│   └── raci-moscow.md
+└── sql/
+    └── queries.sql
+```
 
 ## Portfolio
 
