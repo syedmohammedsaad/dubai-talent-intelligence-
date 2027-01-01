@@ -1,9 +1,9 @@
-record_id,industry,role_family,seniority,work_mode,location,skill_1,skill_2,monthly_salary_aed,source_type
-DEMO-001,Technology,Data & Analytics,Mid,Hybrid,Dubai,SQL,Power BI,16000,Synthetic demonstration
-DEMO-002,Finance,Business Analysis,Senior,On-site,DIFC,Requirements Analysis,Stakeholder Management,26000,Synthetic demonstration
-DEMO-003,Consulting,Business Analysis,Entry,Hybrid,Dubai,Excel,Process Mapping,9500,Synthetic demonstration
-DEMO-004,Logistics,Operations,Mid,On-site,Jebel Ali,Excel,Data Analysis,12500,Synthetic demonstration
-DEMO-005,Healthcare,Data & Analytics,Mid,Hybrid,Dubai,SQL,Python,17500,Synthetic demonstration
-DEMO-006,Real Estate,Technology,Senior,On-site,Dubai,Python,Cloud,29000,Synthetic demonstration
-DEMO-007,Retail,Operations,Entry,On-site,Dubai,Excel,Communication,8000,Synthetic demonstration
-DEMO-008,Energy,Technology,Senior,Hybrid,Dubai,Data Engineering,Python,31000,Synthetic demonstration
+industry,demo_vacancies,demand_index,example_roles,example_skills,source_type
+Technology,317,88,"Data Analyst; Software Engineer","SQL; Python; Cloud; Power BI; Data Visualisation",Synthetic aggregate demonstration
+Finance,274,76,"Financial Analyst; Risk Analyst","Excel; Power BI; Financial Modelling; SQL",Synthetic aggregate demonstration
+Consulting,245,68,"Business Analyst; Consultant","Requirements Analysis; Process Mapping; Agile; Communication",Synthetic aggregate demonstration
+Logistics,202,56,"Supply Chain Analyst; Operations Lead","Forecasting; ERP; Excel; Operations Analysis",Synthetic aggregate demonstration
+Healthcare,176,49,"Health Data Analyst; Operations Manager","Reporting; SQL; Data Quality; Excel",Synthetic aggregate demonstration
+Real Estate,158,44,"Property Analyst; Project Manager","Market Research; CRM; Excel; Project Controls",Synthetic aggregate demonstration
+Retail,139,39,"Merchandising Analyst; Retail Manager","Sales Analytics; CRM; Excel; Forecasting",Synthetic aggregate demonstration
+Energy,114,32,"Project Analyst; Energy Engineer","Project Controls; Data Analysis; HSE; Reporting",Synthetic aggregate demonstration
