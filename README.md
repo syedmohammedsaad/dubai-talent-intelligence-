@@ -1,32 +1,45 @@
-# Dubai Talent Intelligence — Interactive 3D Recruiter Dashboard
+# Dubai Talent Intelligence — Interactive 3D Workforce Dashboard
 
-A responsive workforce-intelligence portfolio prototype for exploring synthetic Dubai talent-market examples. Recruiters can explore sector profiles, compare illustrative demand signals, search for role and skill keywords, and inspect an interactive 3D skyline.
+I created this project as a portfolio case study to explore Dubai's workforce landscape through an interactive 3D industry skyline and a recruiter-friendly analytics dashboard.
 
-![Dashboard preview](assets/dashboard-preview.svg)
+The dashboard lets me demonstrate how workforce indicators, sector demand, example roles and skill signals can be explored through filters and interactive visualisations. It is a front-end prototype built with HTML, CSS, JavaScript and Three.js.
 
 ## Live dashboard
 
-**[Open Dubai Talent Intelligence](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)**
+### [Open my Dubai Talent Intelligence dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)
 
-## Recruiter-focused features
+The dashboard is designed for desktop, tablet and mobile screens.
 
-- Search across industry names, example role titles and skills (for example, **Data Analyst**, **SQL** or **Python**).
-- Filter by industry, seniority and work arrangement. Filters combine and update the displayed sample vacancy total, sector comparison, skills and seniority view.
-- Select a labelled 3D tower to inspect the sector's illustrative vacancy count, demand index, example roles and skills.
-- Select a sector from the demand comparison to focus its profile.
-- Drag horizontally to orbit the skyline through a full 360° on desktop or mobile.
-- Use **Start auto-rotate** and **Pause auto-rotate** to control continuous rotation.
-- Use **Reset view** to restore the initial camera angle.
-- Scroll to zoom on desktop and pinch to zoom on touchscreens.
-- The layout adapts to mobile, tablet and desktop widths.
+## Dashboard preview
 
-## 3D interaction
+![Dubai Talent Intelligence dashboard preview — interactive 3D industry skyline, workforce KPI cards and sector insights](assets/dashboard-preview.svg)
 
-The skyline uses a Three.js perspective camera orbiting around the eight sector towers. Horizontal dragging changes the camera azimuth continuously, so users can move all the way around the scene. Vertical dragging adjusts the viewing angle within a safe range.
+[View the dashboard image](assets/dashboard-preview.svg) · [Open the live interactive dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)
 
-## Canonical synthetic demo data
+## What I built
 
-The dashboard and the aggregate CSV use the same sector values. The full illustrative total is **1,625 demo vacancy records**.
+- An interactive 3D skyline with eight labelled industry towers: Technology, Finance, Consulting, Logistics, Healthcare, Real Estate, Retail and Energy.
+- A 360° camera orbit so I can rotate around the skyline by dragging horizontally.
+- Auto-rotate, pause and reset-view controls.
+- Tower selection to inspect each industry's illustrative vacancy count, demand index, example roles and skills.
+- Industry, seniority and work-mode filters.
+- A search field for industry names, example job roles and skills such as Data Analyst, SQL and Python.
+- Workforce KPI cards, industry demand indicators, skills intelligence and seniority mix.
+- A responsive layout for desktop, tablet and mobile screens.
+
+## How to use the dashboard
+
+1. Open the [live dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/).
+2. Use the industry, seniority and work-mode filters to narrow the sample workforce view.
+3. Search for an example role, industry or skill.
+4. Drag horizontally over the 3D skyline to rotate the camera through 360°.
+5. Use the auto-rotate and reset-view controls to change the 3D view.
+6. Select a labelled tower to open its sector information. Select it again or tap an empty area to close the details.
+7. Select an industry demand bar to apply that sector filter; select it again to clear the selection.
+
+## Synthetic demo data
+
+I use synthetic demonstration data to show how the dashboard works. The same sector totals and demand scores are documented here and in the project's aggregate CSV.
 
 | Industry | Demo vacancies | Demand index |
 |---|---:|---:|
@@ -40,53 +53,49 @@ The dashboard and the aggregate CSV use the same sector values. The full illustr
 | Energy | 114 | 32 |
 | **Total** | **1,625** | — |
 
-Filter assumptions used in the prototype:
-- Seniority: Entry **26%**, Mid **48%**, Senior **26%**.
-- Work mode: On-site **46%**, Hybrid **42%**, Remote **12%**.
+The dashboard also uses these illustrative filter assumptions:
 
-These are synthetic assumptions used to demonstrate dashboard interactions. Role titles and skills are examples for each sector, not actual job-posting extracts.
+- Seniority: Entry 26%, Mid 48%, Senior 26%.
+- Work mode: On-site 46%, Hybrid 42%, Remote 12%.
 
-## Dashboard guide
+These figures are for demonstrating the interface and filter behaviour only. They are not verified Dubai employment statistics or live job advertisements.
 
-| Dashboard area | Purpose |
-|---|---|
-| KPI cards | Matching sample vacancies, sectors in view, skill signals and work modes |
-| 3D skyline | Explore and select eight labelled industry towers |
-| Industry demand | Compare illustrative sector demand scores |
-| Skills intelligence | Review example skills associated with selected sectors |
-| Seniority mix | View the selected seniority filter and illustrative mix |
+## Technology I used
 
-## Technology
+- **HTML5 and CSS3** — dashboard structure, styling and responsive layout
+- **JavaScript** — search, filter calculations and interactions
+- **Three.js** — 3D skyline, camera orbit, lighting and tower selection
+- **Canvas textures** — labels on the 3D towers
+- **GitHub Pages** — publishing the dashboard
 
-- HTML5 and CSS3 — responsive dashboard interface
-- JavaScript — search, filter calculations and interactive state
-- Three.js — 3D scene, perspective camera, tower selection and 360° orbit
-- Canvas textures — tower labels
-- GitHub Pages — static hosting
+## Run the project locally
 
-## Run locally
+1. Clone or download this repository.
+2. Open `index.html` in a modern web browser.
+3. Keep an internet connection available so the Three.js library and web fonts can load from their CDNs.
 
-1. Clone or download the repository.
-2. Open `index.html` in a modern browser.
-3. Keep an internet connection available for Three.js and web fonts loaded from CDNs.
+## GitHub Pages deployment
 
-## Publish with GitHub Pages
+I publish the dashboard using GitHub Pages:
 
-1. Open **Settings → Pages**.
+1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**.
-4. Save and wait for deployment to finish.
-5. Open the [live dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/).
+3. Select branch **main** and folder **/(root)**.
+4. Save and wait for the deployment to complete.
+5. Visit the [live dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/).
 
-## Repository contents
+## Repository structure
 
 ```text
 .
 ├── index.html
 ├── README.md
-├── assets/dashboard-preview.svg
-├── analysis/analysis-notes.md
-├── data/sample-jobs.csv
+├── assets/
+│   └── dashboard-preview.svg
+├── analysis/
+│   └── analysis-notes.md
+├── data/
+│   └── sample-jobs.csv
 ├── docs/
 │   ├── BRD.md
 │   ├── stakeholder-analysis.md
@@ -94,15 +103,16 @@ These are synthetic assumptions used to demonstrate dashboard interactions. Role
 │   ├── user-stories-uat.md
 │   ├── kpi-dictionary.md
 │   └── raci-moscow.md
-└── sql/queries.sql
+└── sql/
+    └── queries.sql
 ```
 
-## Data limitations
+## Data disclaimer
 
-All counts, demand scores, role titles and skill lists are synthetic demonstration content. They are not verified Dubai employment statistics, live job advertisements, confirmed salary offers or a real-time labour-market feed. The skyline is a conceptual industry visualisation, not a geographic map or district-demand model. Do not use the figures for hiring or salary decisions.
+I use synthetic demonstration values for vacancy counts, demand scores, roles and skills. They are not verified Dubai employment statistics, live job advertisements, confirmed salary offers or a real-time labour-market feed. The 3D skyline is a conceptual industry visualisation, not a geographic map or measured district-demand model.
 
-## Project links
+## My project links
 
-- [Main portfolio](https://syedmohammedsaad.github.io/)
-- [GitHub repository](https://github.com/syedmohammedsaad/dubai-talent-intelligence-)
-- [Live dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-)
+- [My main portfolio](https://syedmohammedsaad.github.io/)
+- [This project's GitHub repository](https://github.com/syedmohammedsaad/dubai-talent-intelligence-)
+- [My live Dubai Talent Intelligence dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)
