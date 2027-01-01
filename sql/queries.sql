@@ -1,26 +1,31 @@
--- Dubai Talent Intelligence: illustrative SQL examples
--- These queries are for the synthetic data schema only; not actual Dubai market evidence.
+-- Dubai Talent Intelligence — SQL examples
+-- Schema: data/sample-jobs.csv (one aggregate row per industry).
+-- All values are synthetic demonstration data, not actual job-market observations.
 
--- 1. Records by industry
-SELECT industry, COUNT(*) AS job_records
-FROM sample_jobs
-GROUP BY industry
-ORDER BY job_records DESC;
+-- 1. Total illustrative vacancies (expected total: 1,625)
+SELECT SUM(demo_vacancies) AS total_demo_vacancies
+FROM industry_summary;
 
--- 2. Average salary by role family (only after validating currency and pay period)
-SELECT role_family, AVG(monthly_salary_aed) AS avg_monthly_salary_aed
-FROM sample_jobs
-WHERE monthly_salary_aed IS NOT NULL
-GROUP BY role_family;
+-- 2. Sector counts and demand scores (same values used in dashboard)
+SELECT industry, demo_vacancies, demand_index
+FROM industry_summary
+ORDER BY demo_vacancies DESC;
 
--- 3. Work mode distribution
-SELECT work_mode, COUNT(*) AS records,
-       ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS share_pct
-FROM sample_jobs
-GROUP BY work_mode;
+-- 3. Share of illustrative demo vacancies by sector
+SELECT industry, demo_vacancies,
+       ROUND(100.0 * demo_vacancies /
+         SUM(demo_vacancies) OVER (), 1) AS vacancy_share_pct
+FROM industry_summary
+ORDER BY demo_vacancies DESC;
 
--- 4. Seniority by industry
-SELECT industry, seniority, COUNT(*) AS records
-FROM sample_jobs
-GROUP BY industry, seniority
-ORDER BY industry, records DESC;
+-- 4. Highest and lowest illustrative demand scores
+SELECT industry, demand_index
+FROM industry_summary
+ORDER BY demand_index DESC;
+
+-- 5. Check that the eight sector aggregates reconcile to the dashboard KPI
+SELECT COUNT(*) AS industry_count,
+       SUM(demo_vacancies) AS total_demo_vacancies,
+       MIN(demand_index) AS min_demand_index,
+       MAX(demand_index) AS max_demand_index
+FROM industry_summary;
