@@ -1,0 +1,9 @@
+record_id,industry,role_family,seniority,work_mode,location,skill_1,skill_2,monthly_salary_aed,source_type
+DEMO-001,Technology,Data & Analytics,Mid,Hybrid,Dubai,SQL,Power BI,16000,Synthetic demonstration
+DEMO-002,Finance,Business Analysis,Senior,On-site,DIFC,Requirements Analysis,Stakeholder Management,26000,Synthetic demonstration
+DEMO-003,Consulting,Business Analysis,Entry,Hybrid,Dubai,Excel,Process Mapping,9500,Synthetic demonstration
+DEMO-004,Logistics,Operations,Mid,On-site,Jebel Ali,Excel,Data Analysis,12500,Synthetic demonstration
+DEMO-005,Healthcare,Data & Analytics,Mid,Hybrid,Dubai,SQL,Python,17500,Synthetic demonstration
+DEMO-006,Real Estate,Technology,Senior,On-site,Dubai,Python,Cloud,29000,Synthetic demonstration
+DEMO-007,Retail,Operations,Entry,On-site,Dubai,Excel,Communication,8000,Synthetic demonstration
+DEMO-008,Energy,Technology,Senior,Hybrid,Dubai,Data Engineering,Python,31000,Synthetic demonstration
