@@ -1,18 +1,22 @@
 # Analysis Notes
 
 ## Project framing
-This repository is a front-end portfolio prototype. The sample indicators are not a statistical study of Dubai's labour market.
+This is a responsive front-end portfolio prototype. The dashboard uses a single synthetic aggregate industry dataset, shared conceptually by the sector cards, filter calculations, README and SQL examples.
+
+## Canonical demo values
+The eight sector vacancy values are Technology 317, Finance 274, Consulting 245, Logistics 202, Healthcare 176, Real Estate 158, Retail 139 and Energy 114. They sum to 1,625. Sector demand index values are 88, 76, 68, 56, 49, 44, 39 and 32 respectively. The CSV stores these aggregate values. The dashboard uses the same values in its sector configuration.
+
+Seniority shares are Entry 26%, Mid 48%, Senior 26%. Work-mode shares are On-site 46%, Hybrid 42%, Remote 12%. The dashboard applies these proportions to the sector aggregate totals when filters are selected, rounding the resulting display count to the nearest whole record.
 
 ## Questions the prototype is designed to support
-- Which industry categories are represented in the sample?
-- How might role-family demand be compared once a reliable dataset is available?
-- Which skills recur across vacancies after normalisation?
-- How do seniority and work-mode patterns differ by sector?
-- What information would a recruiter or workforce planner need to validate before acting?
+- How might sector-level vacancy demand be compared in a consistent dashboard?
+- Which skills and role families could be explored by sector?
+- How might seniority and work-mode assumptions change filtered sample totals?
+- What would a recruiter or workforce planner need to validate before using real market evidence?
 
-## Recommended analysis workflow for a real dataset
+## Recommended workflow for a real dataset
 1. Define population, date window and inclusion criteria.
-2. Acquire licensed vacancy records and preserve source metadata.
+2. Acquire appropriately licensed vacancy records and preserve source metadata.
 3. Profile missingness, duplicates and outliers.
 4. Normalise job titles, industry, location, seniority, salary and work mode.
 5. Extract and map skills with documented synonym rules.
@@ -25,11 +29,10 @@ This repository is a front-end portfolio prototype. The sample indicators are no
 - Salary ranges in postings may be missing, negotiable or incomparable.
 - A skill's frequency in advertisements is not proof of skill scarcity.
 - Location labels may not identify a precise worksite.
-- A short time window can be distorted by reposts and seasonal hiring.
+- Synthetic demo values must not be presented as verified market statistics.
 
-## Current implementation status
-- HTML/CSS dashboard shell: implemented.
-- Three.js concept skyline: implemented.
-- Example sector bars, skill tags, trend and salary placeholders: implemented.
-- Industry filter and reset: implemented as illustrative UI behaviour.
+## Current implementation
+- Responsive HTML/CSS dashboard: implemented.
+- Three.js 3D industry skyline with labelled towers, full 360-degree drag orbit, auto-rotation, zoom and tower selection: implemented.
+- Industry, seniority and work-mode filter interface: implemented with synthetic aggregate calculations.
 - Live job-market ingestion, verified salary analysis and geographic district analysis: not implemented.
