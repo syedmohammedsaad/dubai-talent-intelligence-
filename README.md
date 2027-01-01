@@ -12,9 +12,9 @@ The dashboard is designed for desktop, tablet and mobile screens.
 
 ## Dashboard preview
 
-![Dubai Talent Intelligence dashboard preview — interactive 3D industry skyline, workforce KPI cards and sector insights](https://raw.githubusercontent.com/syedmohammedsaad/dubai-talent-intelligence-/main/assets/dashboard-preview.svg)
+<p align="center"><img src="https://github.com/syedmohammedsaad/dubai-talent-intelligence-/raw/refs/heads/main/assets/dashboard-preview.svg" alt="Dubai Talent Intelligence dashboard preview showing the 3D industry skyline, workforce KPI cards and sector insights" width="100%"></p>
 
-[View the dashboard image](https://github.com/syedmohammedsaad/dubai-talent-intelligence-/blob/main/assets/dashboard-preview.svg) · [Open the live interactive dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)
+[View the dashboard preview image](https://github.com/syedmohammedsaad/dubai-talent-intelligence-/raw/refs/heads/main/assets/dashboard-preview.svg) · [Open the live interactive dashboard](https://syedmohammedsaad.github.io/dubai-talent-intelligence-/)
 
 ## What I built
 
