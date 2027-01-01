@@ -10,10 +10,10 @@ An interactive portfolio prototype exploring Dubai workforce and job-market ques
 
 The dashboard includes:
 - Interactive Three.js 3D industry skyline (drag to orbit, scroll to zoom, click towers).
-- Workforce KPI cards and industry filter.
-- Illustrative industry demand index.
-- Skills intelligence and seniority mix.
-- Illustrative hiring trend and salary-band views.
+- Four concise KPI cards for demo records, industry categories, skill signals and BA deliverables.
+- One industry filter connected to the demand index.
+- Interactive 3D sector skyline with orbit, zoom and tower selection.
+- Skills intelligence panel.
 - Business Analysis workbench with links to project artefacts.
 
 ## Business Analysis documentation
@@ -33,7 +33,7 @@ The dashboard includes:
 - [Synthetic sample CSV](data/sample-jobs.csv)
 - [Example SQL queries](sql/queries.sql)
 
-All sample records and dashboard metrics are synthetic demonstration content. They are not verified Dubai labour-market statistics, live job advertisements or confirmed salary offers. The 3D skyline is conceptual and does not represent actual building locations or measured district demand.
+All sample records and dashboard metrics are synthetic demonstration content. They are not verified Dubai labour-market statistics or live job advertisements. The 3D skyline is conceptual and does not represent actual building locations or measured district demand.
 
 ## Technology
 
