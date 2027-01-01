@@ -20,17 +20,17 @@ The dashboard currently includes:
 
 ### Dashboard layout
 
-```mermaid
-flowchart TD
-    A[Dubai Talent Intelligence] --> B[Workforce KPI cards]
-    A --> C[Interactive 3D hiring skyline]
-    A --> D[Illustrative industry mix]
-    A --> E[Skills intelligence]
-    A --> F[Business Analysis workbench]
-    F --> G[BRD and stakeholder analysis]
-    F --> H[As-Is / To-Be and gap analysis]
-    F --> I[User stories, KPIs, RACI and UAT]
-```
+The current page is organised into these visible sections:
+
+| Dashboard section | What it shows |
+|---|---|
+| **01 — Workforce KPIs** | Four illustrative sample KPI cards |
+| **02 — 3D hiring skyline** | Interactive industry towers; drag to rotate and scroll to zoom |
+| **03 — Industry mix** | Illustrative demand bars for selected industries |
+| **04 — Skills intelligence** | Example technical and Business Analyst skill tags |
+| **05 — BA workbench** | A summary of the Business Analysis activities represented |
+
+**Page flow:** Workforce KPIs → 3D hiring skyline + industry mix + skills intelligence → Business Analysis workbench.
 
 ## Business Analyst concepts represented
 
