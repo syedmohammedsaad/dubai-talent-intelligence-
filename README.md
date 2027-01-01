@@ -59,8 +59,21 @@ The site is published from the `main` branch and repository root (`/(root)`) thr
 .
 ├── index.html
 ├── README.md
-└── assets/
-    └── dashboard-preview.svg
+├── assets/
+│   └── dashboard-preview.svg
+├── analysis/
+│   └── analysis-notes.md
+├── data/
+│   └── sample-jobs.csv
+├── docs/
+│   ├── BRD.md
+│   ├── stakeholder-analysis.md
+│   ├── process-gap-analysis.md
+│   ├── user-stories-uat.md
+│   ├── kpi-dictionary.md
+│   └── raci-moscow.md
+└── sql/
+    └── queries.sql
 ```
 
 ## Data note
